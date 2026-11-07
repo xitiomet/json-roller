@@ -170,6 +170,8 @@ FunctionEnd
 ;Interface Settings
 
   !define MUI_ABORTWARNING
+  !define MUI_ICON "..\main\resources\jsonroller.ico"
+  !define MUI_UNICON "..\main\resources\jsonroller.ico"
 
 ;--------------------------------
 ;Pages
